@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0206-reverse-linked-list) |
+| [1922-count-good-numbers](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/1922-count-good-numbers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/0268-missing-number) |
+| [1922-count-good-numbers](https://github.com/pranavsp12-dev/Leetcode-problems/tree/master/1922-count-good-numbers) |
 ## Newton's Method
 |  |
 | ------- |
